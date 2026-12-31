@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Termux</title>
+</head>
+<style>
+  body{
+    background:black;
+    color:white;
+    text-align:left;
+    font-family: sans-serif;
+  }
+  footer {
+    color: dimgrey;
+    font-size: 15px;
+  }
+  h1{
+    color:lime;
+  }
+  h2{
+    color:red;
+  }
+  img{
+    border-radius: 10px;
+    margin:5px 0;
+  }
+</style>
+<body>
+  <h1>Pax Mobil</h1>
+    <nav>
+      <p><a style="color: cyan;" href="index.html"> Home </a></p>
+      <p><a style="color: cyan;" href="cpp_tutorial.html">C++ Tutorial and Notes </a></p>
+       <p> <a style="color: cyan;" href="about.html">About</a></p>
+    </nav>
+  <p>Termux</p>
+  <ul>
+    <li>Installing </li>
+    <li>Update and Upgrade </li>
+    <li>Install packages </li>
+    <li>Compiling and Running C++ program</li>
+    <li>Other packages in Termux</li>
+  </ul>
+  <hr>
+  <p>If you want to start using Termux on android, follow this simple steps:
+  </p>
+  <p>
+    Termux is easy to get on android.<br>
+NB: <i>This a rootless, no access to root .</i><br>
+You can get it on Playstore or F-Droid. (Take note: The  play store version is outdated and cant access files from your device.The permission is needed for full control) 
+<h3><u> 1.Get F-Droid </u> </h3>
+Go to your browser and search for F-Droid(Home for open source apps).<br> Download the F-Droid APK and install it.
+<h3><u>2.Get Termux </u></h3>
+Open F-Droid and search  Termux and press install,(Its a  black with >_ ) 
+<img   src="termux.jpg" height="50" alt="Termux apk image">
+<h3><u>3.perform updates and upgrades on Termux </u></h3>
+After open Termux, its a command line interface, so it will have a blinking cursor. <br>
+type : pkg update - for updating all Termux packages <br>
+type : pkg upgrade - Its upgrade all packages. <br>
+<h3><u>4.Installing desired packages</u></h3>
+Next steps depends on what you intend to do.. <br>
+   Programming - you need editor, compiler and debugger.
+  This largely depends on the language.  <br>C/C++ - you need:
+  clang++ - compiler, gdb - debugger, nano/vim for text editor. <br>  :
+  <ul>
+      pkg install clang - install clang++ .The compiler<br>
+       pkg install gdb - installs the debugger. <br>
+       pkg install nano - installs nano, the text editor <br>
+       pkg install vim - install vim , another text editor.
+  </ul> 
+  <h3><u>5.Compiling and running a C++ program </u></h3>
+        Compiling and running A C++ program <br>
+        type : nano hello.cpp - this open the editor                           where you can type you                         program/code.  <br>     <pre><code>    
+                   #include &lt;iostream&gt; 
+                    using namespace std;
+                    int main(){ 
+                                
+                       cout &lt;&lt;"Hello world.";
+                     return 0;
+                    }
+          </code></pre>                    
+                              
+                              -then press CTRL X +Y then  Enter to save.<br>
+      type : clang++ hello.cpp -o hello   -This compiles 
+                                your program.
+        <br>                        
+      type : ./hello  -This runs you program and you get your output. <br> Output :  Hello world.          <br><br>   
+        
+   JUST LIKE THAT YOU HAVE  COMPILED AND RUN A C++ PROGRAM ON YOUR PHONE ..) <br><br>
+  <big>NB: <i>Text editor can be used in any language.Just install it once.</i></big>
+  <br>
+  <h3><u>6.Other useful packages</u></h3>
+  Termux is has more uses other than programming, provided you know have the right packages and you know the commands..(you have to remember them offhead. There is no GUI..) <br>
+  Other useful packages
+  <ul>
+      <li>python - for Python </li>
+           <li> nodejs -for JavaScript </li>
+           <li>git - for git push ,commit, git pull, git clone.</li>
+           <li>curl - for downloading</li>
+           <li>wget - download packages from web</li>
+           <li>openjdk-17 - for Java</li>
+           <li>golang - for Go</li>
+           <li>php</li>
+           <li>ruby</li
+           <li>rust</li>
+  </ul>         
+           
+There 1000+ packages you can install for Termux. install
+packages you only use to save on space...
+<br><br>
+<h3><u>7. Disclaimer</u></h3>
+NB: 
+<big><i>Don't use Termux for illegal purposes. test on network you already have ownership. </i></big>
+        
+  </p>
+  <p align="right">More tutorials on Termux coming soon..</p>
+
+  <br>
+
+    <footer>
+      <p>©2026 Pax Mobil . All rights reserved</p>
+    </footer>
+    
+  </body>
+</html> 
